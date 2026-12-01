@@ -91,6 +91,8 @@ const svc = {
       gallery([
         ['fy-stone-estate-curves', 'Curving front lawn artificial turf installation in Utah'],
         ['fy-cul-de-sac-lawn', 'Front yard artificial turf installation in Utah'],
+        ['turf-closeup', 'Close-up of realistic artificial turf blades'],
+        ['fy-sidewalk-evergreens', 'Front yard turf along a sidewalk'],
         ['by-mountain-lawn-sunset', 'Large backyard turf lawn with mountain view at sunset'],
         ['front-yard-brick-corner', 'Corner lot front yard turf'],
         ['front-yard-boulder-wall', 'Front yard turf with boulder retaining wall'],
@@ -149,6 +151,14 @@ const svc = {
 <ul class="checks"><li><strong>Full removal.</strong> We pull out the old turf and infill.</li><li><strong>Rebuilt base.</strong> Re-graded and compacted in layers so it stays flat and drains right.</li><li><strong>Brand-new turf.</strong> Premium, realistic turf with clean seams and tucked edges.</li></ul>`,
       }),
       installSteps(),
+      gallery([
+        ['fy-cul-de-sac-lawn', 'Brand new front yard turf'],
+        ['fy-sidewalk-evergreens', 'New turf along a sidewalk with evergreens'],
+        ['backyard-shade-tree', 'New backyard turf under a shade tree'],
+        ['fy-stone-estate-island', 'Front lawn turf with planter island'],
+        ['backyard-driveway-lawn', 'Backyard turf lawn beside a driveway'],
+        ['by-big-lawn-mountains', 'Large backyard turf lawn'],
+      ], 'Fresh turf, <em>done right</em>'),
       faq(FAQ.filter((_, i) => [6, 4, 0].includes(i))),
     ],
   },
@@ -168,8 +178,11 @@ const svc = {
 <ul class="checks"><li><strong>Rock &amp; boulders.</strong> Decorative rock beds and boulder accents.</li><li><strong>Curbing &amp; edging.</strong> Clean lines between turf, rock, and planters.</li><li><strong>Full yard design.</strong> New builds and complete makeovers.</li></ul>`,
       }),
       gallery([
-        ['hero-front-yard-fall', 'Landscaped front yard with rock island'],
-        ['front-yard-curved-lawn', 'Curving turf lawn between curbed rock beds'],
+        ['fy-stone-estate-curves', 'Curving turf lawn between curbed rock beds'],
+        ['commercial-venue-boulders', 'Boulder retaining wall and plantings framing a turf lawn'],
+        ['fy-stone-estate-island', 'Curbed planter island in a turf front lawn'],
+        ['by-modern-boulder-wall', 'Boulder wall with turf and rock'],
+        ['fy-corner-fall-planter', 'Corner lot with curbed planter island and fall color'],
         ['front-yard-boulder-wall', 'Boulder wall and turf landscaping'],
       ], 'Landscaping <em>projects</em>'),
     ],
@@ -189,6 +202,14 @@ const svc = {
         html: `<p class="lead">Xeriscaping cuts your outdoor water use and upkeep without giving up curb appeal.</p>
 <ul class="checks"><li><strong>Decorative rock.</strong> Clean beds in the colors and sizes you like.</li><li><strong>Drought-tolerant plants.</strong> Chosen for Utah's climate.</li><li><strong>Turf where you want green.</strong> The look of a lawn without the watering.</li></ul>`,
       }),
+      gallery([
+        ['fy-white-rock-rings', 'White rock tree rings and boulders with turf'],
+        ['fy-new-build-curbed', 'New build yard with curbing, rock, and turf'],
+        ['by-modern-boulder-wall', 'Boulder wall with rock and turf'],
+        ['front-yard-white-rock', 'Front yard with white rock and turf'],
+        ['backyard-curved-lawn-patio', 'Backyard turf with rock borders'],
+        ['fy-park-strip-tree', 'Front yard turf with rock border around an evergreen'],
+      ], 'Water-wise <em>yards</em>'),
     ],
   },
   hardscaping: {
@@ -243,24 +264,32 @@ const areaCopy = {
     sub: 'Kaysville, Layton, Farmington, Bountiful, Syracuse, and every town in between. Local turf installs built for Davis County yards.',
     intro: `Davis County is home base for Peak Turf. From new builds in Syracuse and West Point to established yards in Bountiful and Farmington, we install premium turf, putting greens, and rock landscaping that hold up to Utah winters and summers alike.`,
     photo: 'hero-front-yard-fall',
+    split: 'fy-stone-estate',
+    pics: ['fy-stone-estate-curves', 'pg-big-green-wide', 'fy-cul-de-sac-lawn', 'backyard-fire-pit-pavers', 'fy-white-rock-rings', 'commercial-crosswalk-strips'],
   },
   'salt-lake-county': {
     h1: 'Artificial turf in <em>Salt Lake County.</em>',
     sub: 'Salt Lake City, Sandy, Draper, South Jordan, Herriman, and across the valley. Premium turf and putting greens, installed right.',
     intro: `From city lots in Salt Lake City and Millcreek to bigger yards in Draper, Herriman, and South Jordan, Peak Turf installs realistic turf, custom putting greens, and low-maintenance landscaping across the Salt Lake Valley.`,
     photo: 'backyard-mountain-sunset',
+    split: 'estate-turf-strips-lawn',
+    pics: ['pool-courtyard-pergola', 'by-mountain-lawn-sunset', 'paver-turf-patio-dining', 'pg-view-green-pool', 'backyard-shade-tree', 'fy-park-strip-tree'],
   },
   'utah-county': {
     h1: 'Artificial turf in <em>Utah County.</em>',
     sub: 'Lehi, American Fork, Saratoga Springs, Orem, Provo, and beyond. Turf, putting greens, and landscaping built to last.',
     intro: `Utah County has some of the fastest-growing neighborhoods in the state, and plenty of new-build yards that start as dirt. Peak Turf turns them into finished, low-maintenance yards with premium turf, putting greens, and rock landscaping.`,
     photo: 'pg-big-green-wide',
+    split: 'pg-mountain-green',
+    pics: ['fy-new-build-curbed', 'by-big-lawn-mountains', 'pg-chipping-wide', 'by-modern-boulder-wall', 'backyard-curved-lawn-patio', 'commercial-venue-boulders'],
   },
   'st-george': {
     h1: 'Artificial turf in <em>St. George.</em>',
     sub: 'St. George, Washington, Hurricane, Santa Clara, and Ivins. Premium turf, putting greens, and turf replacement for Southern Utah.',
     intro: `In St. George, turf is everywhere, so the difference is how it's built. Peak Turf converts leftover grass strips into realistic turf, replaces old turf that's faded, flat, or sinking, and builds custom backyard putting greens across Washington County. We plan every yard around Southern Utah's heat: the right turf, the right infill, and shade where you need it.`,
     photo: 'front-yard-walkway',
+    split: 'pool-backyard-turf',
+    pics: ['fy-corner-fall-planter', 'pool-stepping-stones-turf', 'pg-green-low-angle', 'estate-pool-slide', 'fy-stone-estate-island', 'front-yard-white-rock'],
   },
 }
 for (const a of AREAS) {
@@ -281,10 +310,11 @@ for (const a of AREAS) {
       textSplit({
         eyebrow: `Turf in ${a.short}`,
         title: `Local turf pros <em>in ${a.short}.</em>`,
-        photo: 'front-yard-stone-house',
-        alt: `Premium artificial turf front yard in ${label}`,
+        photo: c.split,
+        alt: 'Premium artificial turf project by Peak Turf & Landscaping',
         html: `<p class="lead">${c.intro}</p><h3 class="mini">Cities we serve in ${a.county}</h3><p class="city-list">${a.cities.join(' · ')}</p>`,
       }),
+      gallery(c.pics.map((n) => [n, 'Artificial turf project by Peak Turf & Landscaping']), 'Recent <em>projects</em>'),
       serviceCards(`Everything your ${a.short} yard <em>needs.</em>`),
       installSteps(),
       reviews(),
@@ -310,7 +340,7 @@ add({
   body: [
     hero({ eyebrow: 'Project gallery', h1: 'Real yards. <em>Real Peak Turf work.</em>', sub: 'Every photo here is a project we installed.', photo: 'front-yard-stone-house', alt: 'Peak Turf front yard project', form: false }),
     gallery([
-      ['fy-stone-estate', 'Luxury stone home with artificial turf front lawn'], ['pg-big-green-wide', 'Backyard putting green with five flags'], ['fy-stone-estate-curves', 'Curving turf lawn with curbed rock beds'],
+      ['fy-stone-estate', 'Luxury stone home with artificial turf front lawn'], ['fy-corner-fall-planter', 'Corner lot turf with planter island'], ['fy-sidewalk-evergreens', 'Front yard turf along a sidewalk'], ['pg-big-green-wide', 'Backyard putting green with five flags'], ['fy-stone-estate-curves', 'Curving turf lawn with curbed rock beds'],
       ['pg-chipping-wide', 'Backyard chipping pad and putting green'], ['fy-stone-estate-corner', 'Corner lot turf with landscaped island'], ['pg-chipping-to-green', 'Chipping area and putting green'],
       ['fy-stone-estate-island', 'Front lawn turf with curbed planter island'], ['fy-new-build-curbed', 'New build front yard turf with stamped curbing'], ['pool-turf-modern', 'Modern backyard turf panel beside a pool deck'],
       ['fy-park-strip-tree', 'Front yard turf around a large evergreen'], ['paver-turf-strips-walkway', 'Paver walkway with turf strips'], ['by-modern-boulder-wall', 'Modern backyard turf with boulder retaining wall'],
