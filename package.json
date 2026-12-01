@@ -1,0 +1,9 @@
+{
+  "name": "peak-turf-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "node src/build.mjs && npx -y serve@14.2.4 dist -l 4300"
+  }
+}
